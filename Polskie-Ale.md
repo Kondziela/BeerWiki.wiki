@@ -27,4 +27,4 @@
 
 ## Uwagi
 Źle przeliczyłem cukier xD
-Dla czystszego smaku i głębszego dofermentowania można by użyć US-05
+*Dla czystszego smaku i głębszego dofermentowania można by użyć US-05
