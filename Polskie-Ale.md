@@ -1,0 +1,29 @@
+## Woda
+* zacieranie:   12 L
+* wysładzanie: 15 L
+
+## Słody
+* Pale Ale Strzegom 4kg
+* Carahell Weyermann 0,5kg
+
+## Zacieranie
+* 66-68 C    35 min
+* 72 C    45 min
+
+## Chmiele
+* marynka:    25 g | 60 min
+* lubelski:   33 g | 15 min
+* lubelski:   5g   | 5min
+
+## Drożdże
+* Fermentis S-04     1 opakowanie
+
+## Ekstrakt
+* początkowy:   12 blg (~21l)
+* końcowy:      4,5  blg
+
+## Refermentacja
+* sacharoza 3g/l
+
+## Uwagi
+Źle przeliczyłem cukier xD
