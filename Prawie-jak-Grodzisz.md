@@ -7,8 +7,8 @@
 * pszeniczny wędzony dębem:  2 kg
 
 ## Zacieranie
-* 64 C    40 min.
-* 72 C    40 min.
+* 64*C    40 min.
+* 72*C    40 min.
 
 ## Chmiele
 * marynka:    20 g | 60 min.
