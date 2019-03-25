@@ -7,8 +7,8 @@
 * Carahell Weyermann 0,5kg
 
 ## Zacieranie
-* 66-68 C    35 min
-* 72 C    45 min
+* 64*C    35 min
+* 72*C    45 min
 
 ## Chmiele
 * marynka:    25 g | 60 min
@@ -28,3 +28,4 @@
 ## Uwagi
 * Źle przeliczyłem cukier xD spokojnie można 4-6g myślę [update pending]
 * Dla czystszego smaku i głębszego dofermentowania można by użyć US-05
+* przerwa maltozowa w 64? nie wiem czy zostało to źle zanotowane czy rzeczywiście z niewyjaśnionych przyczyn tak robiliśmy
