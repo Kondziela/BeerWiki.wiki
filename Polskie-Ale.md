@@ -27,5 +27,4 @@
 
 ## Uwagi
 * Źle przeliczyłem cukier xD spokojnie można 4-6g myślę [update pending]
-* Dla czystszego smaku i głębszego dofermentowania można by użyć US-05
-* przerwa maltozowa w 64? nie wiem czy zostało to źle zanotowane czy rzeczywiście z niewyjaśnionych przyczyn tak robiliśmy
+* Dla czystszego smaku i głębszego dofermentowania można by użyć drożdży US-05
