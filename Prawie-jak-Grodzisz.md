@@ -18,8 +18,8 @@
 * Fermentis S-33     1 opakowanie
 
 ## Ekstrakt
-* początkowy:   11 blg (~19l)
-* końcowy:      4  blg
+* początkowy:   11 Blg (~19l)
+* końcowy:      4  Blg
 
 ## Refermentacja
 * sacharoza 6g/l
