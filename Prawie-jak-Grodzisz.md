@@ -22,6 +22,6 @@
 * końcowy:      4  Blg
 
 ## Refermentacja
-* sacharoza 6g/l
+* sacharoza 5,25g/l
 
 ## Uwagi
