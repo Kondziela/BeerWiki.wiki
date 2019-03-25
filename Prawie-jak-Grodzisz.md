@@ -21,4 +21,7 @@
 * początkowy:   11 blg (~19l)
 * końcowy:      4  blg
 
+## Refermentacja
+* sacharoza 6g/l
+
 ## Uwagi
