@@ -1,6 +1,6 @@
 ## Woda
-* zacieranie:   14 L
-* wysładzanie: 14 L
+* zacieranie:   14 l
+* wysładzanie: 14 l
 
 ## Słody
 * pszeniczny:                2 kg
