@@ -19,8 +19,8 @@
 * Fermentis S-04     1 opakowanie
 
 ## Ekstrakt
-* początkowy:   12 blg (~21l)
-* końcowy:      4,5  blg
+* początkowy:   12 Blg (~21l)
+* końcowy:      4,5  Blg
 
 ## Refermentacja
 * sacharoza 3g/l
