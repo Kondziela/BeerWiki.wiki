@@ -26,5 +26,5 @@
 * sacharoza 3g/l
 
 ## Uwagi
-* Źle przeliczyłem cukier xD
+* Źle przeliczyłem cukier xD spokojnie można 4-6g myślę [update pending]
 * Dla czystszego smaku i głębszego dofermentowania można by użyć US-05
