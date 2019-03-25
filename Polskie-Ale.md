@@ -1,6 +1,6 @@
 ## Woda
-* zacieranie:   12 L
-* wysładzanie: 15 L
+* zacieranie:   12 l
+* wysładzanie: 15 l
 
 ## Słody
 * Pale Ale Strzegom 4kg
