@@ -11,7 +11,7 @@
 * 72*C    45 min
 
 ## Chmiele
-* marynka:    25 g | 60 min
+* marynka:    25 g | 70 min
 * lubelski:   33 g | 15 min
 * lubelski:   5g   | 5min
 
