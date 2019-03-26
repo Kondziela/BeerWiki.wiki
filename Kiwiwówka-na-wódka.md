@@ -1,8 +1,8 @@
 ## Skład
-* kiwi 2 dniowe 1 kg
+* kiwi (2 dniowe) 1 kg
 * wódka 0,7 ml
 * cukier 150 g
-* woda 100ml
+* woda 100 ml
 
 ## Rezultat
 * Płynu: 1,1 L
@@ -19,3 +19,4 @@
 * Słodycz: 8
 * Kwaśność: 7
 * alkohol: 6
+### Suma: 27,5
