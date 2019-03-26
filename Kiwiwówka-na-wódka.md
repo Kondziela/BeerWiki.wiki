@@ -19,4 +19,4 @@
 * Słodycz: 8
 * Kwaśność: 7
 * alkohol: 6
-### Suma: 27,5
+### Suma: 27,5 / 40
