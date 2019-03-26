@@ -6,5 +6,5 @@ Welcome to the BeerWiki wiki!
 
 ## Nalewki
 ### Kiwiwówka
-* Kiwiwówka 1
+* [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)``
 * Kiwiwówka 2
