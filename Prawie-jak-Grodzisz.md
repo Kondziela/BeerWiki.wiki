@@ -9,7 +9,7 @@
 ## Zacieranie
 * 64*C    40 min.
 * 72*C    40 min.
-
+* 76*C 10min
 ## Chmiele
 * marynka:    20 g | 60 min.
 * lubelski:   40 g | na zimno
