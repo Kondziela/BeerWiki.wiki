@@ -19,4 +19,4 @@
 * Słodycz: 8
 * Kwaśność: 4,5
 * alkohol: 8
-### Suma: 28
+### Suma: 28 / 40
