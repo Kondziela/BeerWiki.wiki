@@ -25,3 +25,4 @@
 * sacharoza 5,25g/l
 
 ## Uwagi
+* Wędzonka na tyle subtelna, że śmiało można zwiększyć udział słodu wędzonego (może nawet do 100%?)
