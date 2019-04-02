@@ -12,10 +12,10 @@
 * 68*C    90 min.
 * 76*C 10min
 ## Chmiele
-* Styrian Goldings 		60min |	30g |	15 IBU
-* East Kent Goldings 	60min |	20g	|11 IBU
-* Styrian Goldings 		10min|	15g |	3 IBU
-* East Kent Goldings 	10min |	15g	|3 IBU
+* Styrian Goldings 	60min | 30g | 15 IBU
+* East Kent Goldings 	60min |	20g | 11 IBU
+* Styrian Goldings 	10min |	15g | 3 IBU
+* East Kent Goldings 	10min |	15g | 3 IBU
 
 
 ## Drożdże
