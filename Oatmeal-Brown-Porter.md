@@ -14,7 +14,7 @@
 ## Chmiele
 * Styrian Goldings 		60min |	30g |	15 IBU
 * East Kent Goldings 	60min |	20g	|11 IBU
-* Styrian Goldings 		10min	15g 	3 IBU
+* Styrian Goldings 		10min|	15g |	3 IBU
 * East Kent Goldings 	10min |	15g	|3 IBU
 
 
@@ -28,3 +28,4 @@
 * sacharoza ?
 
 ## Uwagi
+Do uzupełnienia; niestety w pokoju z fermentorem temp skoczyla do 24*
