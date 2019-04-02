@@ -7,7 +7,7 @@
 * Brown 0,5kg
 * Crystal 0,5kg
 * słód pszeniczny czekoladowy 0,15kg (10 min)
-* płatki owsiane błyskawiczne 0,50kg 
+* płatki owsiane błyskawiczne 0,5kg 
 ## Zacieranie
 * 68*C    90 min.
 * 76*C 10min
