@@ -26,5 +26,5 @@
 * sacharoza 3g/l
 
 ## Uwagi
-* Źle przeliczyłem cukier xD spokojnie można 4-6g myślę [update pending]
+* Przy tej ilości cukru nagazowanie jest, chociaż delikatne; nie przeszkadza to ale mogłoby być trochę bardziej nasycone
 * Dla czystszego smaku i głębszego dofermentowania można by użyć drożdży US-05
