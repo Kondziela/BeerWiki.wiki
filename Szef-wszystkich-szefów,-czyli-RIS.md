@@ -18,7 +18,7 @@
 * 78*C 10min
 ## Chmiele
 * Marynka ?g | 60min
-* Lubelski ?g  |10min
+* Lubelski ?g  | 10min
 
 
 ## Drożdże
