@@ -25,4 +25,5 @@
 * sacharoza 5,25g/l
 
 ## Uwagi
-* Wędzonka na tyle subtelna, że śmiało można zwiększyć udział słodu wędzonego (może nawet do 100%?)
+* bardzo duże nagazowanie, na ciepło występuje gushing - prawdopodobnie niedofermentowane do końca
+* aromat wędzony dość delikatny, ale jak najbardziej zauważalny, ewentualnie można spróbować podnieść udział słodu dymionego do 75%?
