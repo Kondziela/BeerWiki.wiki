@@ -1,12 +1,13 @@
 ## Woda
 * zacieranie:   17l
-* wysładzanie: ?
+* wysładzanie: 5l + 12l
 
 ## Słody
 * Pale ale 5kg
 * Monachijski 5kg
-* Jęczmień palony 0,5kg
+* Jęczmień palony 0,6kg
 * Caraaroma 0,5kg
+* Caramunich 0,5kg
 * płatki owsiane 0,5kg
 * płatki jęczmienne 0,5kg
 * Carafa I 0,5kg (10min)
@@ -15,10 +16,10 @@
 * 68*C    60min
 ## Zacieranie 2/2
 * 68*C 60min
-* 78*C 10min
+* 78*C 10min x 2 (problemy z filtrowaniem)
 ## Chmiele
-* Marynka ?g | 60min
-* Lubelski ?g  | 10min
+* Marynka 75g | 60min
+* Lubelski 50g  | 10min
 
 
 ## Drożdże
@@ -31,4 +32,5 @@
 * sacharoza 4g/l
 
 ## Uwagi
-Do uzupełnienia
+* Najprawdopodobniej za słabo wysłodzone.
+* Problemy w początkowej fazie fermentacji burzliwej - piwo uciekało przez rurkę z fermentatora.
