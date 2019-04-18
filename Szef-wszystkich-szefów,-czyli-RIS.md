@@ -26,7 +26,7 @@
 * Fermentis S-04 (~400ml gęstwy po brown porterze)
 
 ## Ekstrakt
-* początkowy:   25 Blg (?l)
+* początkowy:   23,5 Blg (21l)
 * końcowy:      ?
 ## Refermentacja
 * sacharoza 4g/l
