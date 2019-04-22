@@ -23,9 +23,9 @@
 
 ## Ekstrakt
 * początkowy:   15 Blg (18,5l)
-* końcowy:      ?
+* końcowy:      5,25 Blg
 ## Refermentacja
-* sacharoza ?
+* sacharoza ~4g/l
 
 ## Uwagi
 Do uzupełnienia; niestety w pokoju z fermentorem temp skoczyla do 24*
