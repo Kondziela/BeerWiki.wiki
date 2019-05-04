@@ -28,4 +28,4 @@
 * sacharoza ~4g/l
 
 ## Uwagi
-Do uzupełnienia; niestety w pokoju z fermentorem temp skoczyla do 24*
+paloność delikatna, ale zauważalna (można rozważyć mniejszy udział słodu palonego); pełny, delikatnie słodkawy (zakładając lepsze warunki fermentacji i głębsze dofermentowanie warto rozważyć większy udział płatków lub słodów karmelizowanych żeby zachować "pełnię")
