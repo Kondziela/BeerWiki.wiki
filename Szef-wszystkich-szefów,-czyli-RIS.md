@@ -27,10 +27,11 @@
 
 ## Ekstrakt
 * początkowy:   23,5 Blg (21l)
-* końcowy:      ?
+* końcowy:      7 Blg
 ## Refermentacja
 * sacharoza 4g/l
 
 ## Uwagi
 * Najprawdopodobniej za słabo wysłodzone.
 * Problemy w początkowej fazie fermentacji burzliwej - piwo uciekało przez rurkę z fermentatora.
+* Chyba za mało palony jak na RISa
