@@ -28,4 +28,4 @@
 ## Uwagi
 * Przy tej ilości cukru nagazowanie jest, chociaż delikatne; nie przeszkadza to ale mogłoby być trochę bardziej nasycone
 * Dla czystszego smaku i głębszego dofermentowania można by użyć drożdży US-05
-* Prawdopodobnie ze względu na zbyt wysoką temp. fermentacji wyczuwalny zapach siarkowy, który  zanika, jeśli piwo chwile "pooddycha"
+* Prawdopodobnie ze względu na zbyt wysoką temp. fermentacji wyczuwalny zapach siarkowy, który  zanika, jeśli piwo chwile "pooddycha"; wyczuwalne także posmaki estrowe - podsumowując wygląda na to, że szczep S-04 pracuje fatalnie przy temperaturze zbliżonej do górnej tolerancji podawanej przez producenta
