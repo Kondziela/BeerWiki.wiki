@@ -20,7 +20,7 @@
 
 ## Ekstrakt
 * początkowy:   13 Blg (~21l)
-* końcowy:      ?  Blg
+* końcowy:      1  Blg
 
 ## Refermentacja
 * sacharoza ?
