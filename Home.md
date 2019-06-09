@@ -6,6 +6,7 @@
 * [Oatmeal Brown Porter](https://github.com/Kondziela/BeerWiki/wiki/Oatmeal-Brown-Porter)
 * [Szef wszystkich szefów, czyli RIS](https://github.com/Kondziela/BeerWiki/wiki/Szef-wszystkich-szef%C3%B3w,-czyli-RIS)
 * [Fruity Ale](https://github.com/Kondziela/BeerWiki/wiki/Fruity-Ale)
+* [Farmhouse Ale](https://github.com/Kondziela/BeerWiki/wiki/Farmhouse-Ale)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
