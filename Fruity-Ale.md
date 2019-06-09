@@ -23,7 +23,7 @@
 * końcowy:      1  Blg
 
 ## Refermentacja
-* sacharoza ?
+* sacharoza 6g/l
 
 ## Uwagi
 * Zmodyfikowane [Polskie Ale](https://github.com/Kondziela/BeerWiki/wiki/Polskie-Ale) w ramach poszukiwania szczepu drożdży pracującego w wysokich temperaturach
