@@ -18,10 +18,10 @@
 * MJ's M29 French Saison   1 opakowanie
 
 ## Ekstrakt
-* początkowy:   12,5 Blg (~27l)
-* końcowy:      ?  Blg
+* początkowy:   13,5 Blg (~27l)
+* końcowy:      0,8  Blg
 
 ## Refermentacja
-* sacharoza ?
+* sacharoza 6g/l
 
 ## Uwagi
