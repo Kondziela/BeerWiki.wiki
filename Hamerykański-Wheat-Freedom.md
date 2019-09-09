@@ -14,7 +14,7 @@
 * Citra 50 g | dryhop
 * Amarillo 50 g | dryhop
 # Ekstrakt
-* Początkowy: 12blg
+* Początkowy: 12,5 blg
 * Końcowy: ?
 # Drożdze
 ### Mauribrew Ale Y514
