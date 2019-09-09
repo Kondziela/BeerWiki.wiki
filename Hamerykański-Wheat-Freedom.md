@@ -4,14 +4,14 @@
 # Słody
 * Pale Ale: 2kg
 * Pszeniczny: 2kg
-* niesłodowa: 1kg
+* Pszenica niesłodowa: 1kg
 # Zacieranie
 * 62*C - 45 min
 * 74*C - 15 min
 # Chmiele
 * Marynka 20 g | 60 min.
 * Citra 50 g | 15 min.
-* Citra 50 g | zimno
-* Amarillo 50 g | zimno
+* Citra 50 g | dryhop
+* Amarillo 50 g | dryhop
 # Drożdze
 ### Mauribrew Ale Y514
