@@ -12,8 +12,8 @@
 # Chmiele
 * Marynka 20 g | 60 min.
 * Citra 50 g | 15 min.
-* Citra 50 g | dryhop
-* Amarillo 50 g | dryhop
+* Citra 50 g | dryhop 5d
+* Amarillo 50 g | dryhop 5d
 # Ekstrakt
 * Początkowy: 12,5 blg
 * Końcowy: ?
