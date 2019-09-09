@@ -13,7 +13,7 @@
 * Citra 50 g | 15 min.
 * Citra 50 g | dryhop
 * Amarillo 50 g | dryhop
-#Ekstrakt
+# Ekstrakt
 *Początkowy: 12blg
 *Końcowy: ?
 # Drożdze
