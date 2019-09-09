@@ -14,4 +14,4 @@
 * Citra 50 g | zimno
 * Amarillo 50 g | zimno
 # Drożdze
-### Active Dry Brewing Yeast ALE 514
+### Mauribrew Ale Y514
