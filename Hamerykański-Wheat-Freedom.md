@@ -1,6 +1,7 @@
 # Woda 
 * zacieranie: 15 L
 * wysładzanie: 15 L
+* obj. po warzeniu: 19,75 L
 # Słody
 * Pale Ale: 2kg
 * Pszeniczny: 2kg
