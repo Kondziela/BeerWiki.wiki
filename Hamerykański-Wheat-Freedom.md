@@ -16,6 +16,6 @@
 * Amarillo 50 g | dryhop 5d
 # Ekstrakt
 * Początkowy: 12,5 blg
-* Końcowy: ?
+* Końcowy: 3,1 blg
 # Drożdze
 ### Mauribrew Ale Y514
