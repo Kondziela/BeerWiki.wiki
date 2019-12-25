@@ -18,8 +18,9 @@
 
 ## Ekstrakt
 * początkowy:   Ksionżu dał dupy
-* końcowy:      TBA
+* końcowy:      8blg (w tym laktoza)
 ## Refermentacja
-* sacharoza 
+* sacharoza 100g/17,5l
 
 ## Uwagi
+Mało wyczuwalna laktoza przed butelkowaniem, zostało jak jest bo i tak był już syrop. W butelkach w ogóle laktozy już nie czuć (zakażenie mlekożernymi bakteriami?)
