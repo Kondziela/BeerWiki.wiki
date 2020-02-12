@@ -17,4 +17,4 @@
 * Początkowy: 9 blg 
 * Końcowy: ?
 # Drożdze
-### Gwoździe i banany FM41
+### Gwoździe i banany FM41 (22*c)
