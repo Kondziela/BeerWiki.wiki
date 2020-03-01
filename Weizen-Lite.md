@@ -1,6 +1,6 @@
 # Woda 
 * zacieranie: 12 L
-* wysładzanie: 15 L
+* wysładzanie: 15 L (plus pare L zimnej wody na "tłok", chyba za dużo generalnie)
 * obj. po warzeniu: 22 + spore straty na dnie
 # Słody
 * Pale Ale: 1kg
@@ -12,9 +12,12 @@
 * 72*C - 10 min
 # Chmiele
 * Lubelski 25 g | 60 min.
-
+* Galaxy AUS 100g | dryhop
 # Ekstrakt
 * Początkowy: 9 blg 
 * Końcowy: ?
 # Drożdze
 ### Gwoździe i banany FM41 (22*c)
+# Uwagi
+* Bardzo duża produkcja H2S, wywietrzenie piwa przed przelaniem i dodanie drutu z miedzi poprawiło sytuacje
+* Ze względu na niski balling piwo wyszło dość wodniste, żeby nadać trochę smaku poszło 100g Galaxy AUS na zimno (4dni)
