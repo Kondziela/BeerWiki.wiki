@@ -10,7 +10,7 @@
 * [Wheat APA](https://github.com/Kondziela/BeerWiki/wiki/Wheat-APA)
 * [Tropical Stout](https://github.com/Kondziela/BeerWiki/wiki/Tropical-Stout)
 * [OatMILK StoutPorter](https://github.com/Kondziela/BeerWiki/wiki/OatMILK-StoutPorter)
-* [Weizen Lite](https://github.com/Kondziela/BeerWiki/wiki/Weizen-Lite)
+* [Galaxy Session Weizen](https://github.com/Kondziela/BeerWiki/wiki/Galaxy-Session-Weizen)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
