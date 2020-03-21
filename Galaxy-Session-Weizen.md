@@ -20,4 +20,5 @@
 ### Gwoździe i banany FM41 (21*c)
 # Uwagi
 * Bardzo duża produkcja H2S, wywietrzenie piwa przed przelaniem i dodanie drutu z miedzi poprawiło sytuacje. Warto rozważyć niższe temperatury żeby drożdże tak nie wariowały
-* Ze względu na niski balling piwo wyszło dość wodniste, żeby nadać trochę smaku poszło 100g Galaxy AUS na zimno (4dni)
+* Ze względu na niski balling piwo wyszło dość wodniste, żeby nadać trochę smaku poszło 100g Galaxy AUS na zimno 
+* 5 dni na zimno luzem zdecydowanie za długo- jebie łodygą
