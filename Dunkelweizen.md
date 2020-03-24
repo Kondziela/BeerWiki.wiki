@@ -14,7 +14,7 @@
 # Chmiele
 * Lubelski 33 g | 60 min.
 # Ekstrakt
-* Początkowy: 12 blg 
+* Początkowy: 15->12 blg 
 * Końcowy: ?
 # Drożdze
 ### Gwoździe i banany FM41 (20-21*c), gęstwa
