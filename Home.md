@@ -11,6 +11,7 @@
 * [Tropical Stout](https://github.com/Kondziela/BeerWiki/wiki/Tropical-Stout)
 * [OatMILK StoutPorter](https://github.com/Kondziela/BeerWiki/wiki/OatMILK-StoutPorter)
 * [Galaxy Session Weizen](https://github.com/Kondziela/BeerWiki/wiki/Galaxy-Session-Weizen)
+* [Dunkelweizen](https://github.com/Kondziela/BeerWiki/wiki/Dunkelweizen)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
