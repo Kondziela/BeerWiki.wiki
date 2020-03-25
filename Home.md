@@ -12,6 +12,7 @@
 * [OatMILK StoutPorter](https://github.com/Kondziela/BeerWiki/wiki/OatMILK-StoutPorter)
 * [Galaxy Session Weizen](https://github.com/Kondziela/BeerWiki/wiki/Galaxy-Session-Weizen)
 * [Dunkelweizen](https://github.com/Kondziela/BeerWiki/wiki/Dunkelweizen)
+* [Bliźniacze Grodzisze](https://github.com/Kondziela/BeerWiki/wiki/Grodzisze-bli%C5%BAniaki)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
