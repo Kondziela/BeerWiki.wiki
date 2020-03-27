@@ -6,8 +6,8 @@ Grodzisz był robiony w 2 wersjach. **Kropka** oznacza wspólny krok dla obu, **
 * wysładzanie: 16 L
 
 # Słody
-* pszeniczny: 2kg
-* pszeniczny wędzony dębem: 2,5 kg
+* pszeniczny: 2,5kg
+* pszeniczny wędzony dębem: 2kg
 
 # Zacieranie
 * 62*C 45 min.
