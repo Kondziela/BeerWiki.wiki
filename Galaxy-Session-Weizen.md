@@ -14,8 +14,8 @@
 * Lubelski 25 g | 60 min.
 * Galaxy AUS 100g | dryhop
 # Ekstrakt
-* Początkowy: 9 blg 
-* Końcowy: ?
+* Początkowy: 9 Blg
+* Końcowy: 2 Blg
 # Drożdze
 ### Gwoździe i banany FM41 (21*c)
 # Uwagi
