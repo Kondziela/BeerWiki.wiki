@@ -26,4 +26,4 @@ Grodzisz był robiony w 2 wersjach. **Kropka** oznacza wspólny krok dla obu, **
 
 # Ekstrakt
 * początkowo 11 Blg (~21L)
-* końcowy: ?
+* końcowy: 2 Blg
