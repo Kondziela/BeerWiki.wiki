@@ -13,6 +13,7 @@
 * [Galaxy Session Weizen](https://github.com/Kondziela/BeerWiki/wiki/Galaxy-Session-Weizen)
 * [Dunkelweizen](https://github.com/Kondziela/BeerWiki/wiki/Dunkelweizen)
 * [Bliźniacze Grodzisze](https://github.com/Kondziela/BeerWiki/wiki/Bli%C5%BAniacze-Grodzisze)
+* [White IPA miliona Chmielii](https://github.com/Kondziela/BeerWiki/wiki/White-IPA-miliona-Chmielii)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
