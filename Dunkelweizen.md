@@ -19,4 +19,5 @@
 # Drożdze
 ### Gwoździe i banany FM41 (20-21*c), gęstwa
 # Uwagi
-chuj wie co wyszło bo się zakaził, ale młode piwo smakowało miło weizenowo, zapaszki też fajne były więc warto kiedyś powtórzyć bez zakażenia
+*chuj wie co wyszło bo się zakaził, ale młode piwo smakowało miło weizenowo, zapaszki też fajne były więc warto kiedyś powtórzyć bez zakażenia
+*przy tej temperaturze SH2 podczas fermentajci
