@@ -17,7 +17,7 @@
 * Początkowy: 12,5 blg
 * Końcowy: 3,25 blg
 # Drożdze
-### S-33 gęstwa
+### S-33 gęstwa ~21*C
 # Uwagi
 * mało smaku chmielowego, może przez brak chmielu na ciepło
 * bardzo niska wydajność, chuj wie czemu - pszenica niesłodowa??
