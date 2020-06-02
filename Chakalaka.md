@@ -1,0 +1,22 @@
+# Woda 
+* zacieranie: 15L
+* wysładzanie: 15L
+* Gotowa brzeczka : 19,2L + 2-3L straty z gara
+
+# Słody
+* Pszeniczny: 4kg
+* Pilzneński: 1kg
+# Zacieranie
+* 63*C - 45 min
+* 72*C - 15 min
+# Chmiele
+* T90 blend 2017 15g | 60'
+* T90 blend 2017 35g | Hopstand 76*C
+* T90 blend 2017 100g | dryhop
+# Ekstrakt
+* Początkowy: 12 Blg
+* Końcowy: ?
+# Drożdze
+### WB-06 ~17*C
+# Uwagi
+* dalej niska wydajność!
