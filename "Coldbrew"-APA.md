@@ -19,5 +19,5 @@
 # Drożdze
 ### S-33 gęstwa ~21*C
 # Uwagi
-* mało smaku chmielowego, może przez brak chmielu na ciepło
+* mogłoby jednak być bardziej chmielowe, może przez brak chmielu na ciepło
 * bardzo niska wydajność, chuj wie czemu - pszenica niesłodowa??
