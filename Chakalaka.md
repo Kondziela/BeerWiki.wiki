@@ -10,13 +10,13 @@
 * 63*C - 45 min
 * 72*C - 15 min
 # Chmiele
-* T90 blend 2017 15g | 60'
-* T90 blend 2017 35g | Hopstand 76*C
-* T90 blend 2017 100g | dryhop
+* RPA blend 2017 15g | 60'
+* RPA blend 2017 35g | Hopstand 76*C
+* RPA blend 2017 100g | dryhop
 # Ekstrakt
 * Początkowy: 12 Blg
 * Końcowy: ?
 # Drożdze
 ### WB-06 ~17*C
 # Uwagi
-* dalej niska wydajność!
+* dalej niska wydajność! może pora pomyśleć o zmienie proporcji woda/słód przy zacieraniu lub wydłużyć proces
