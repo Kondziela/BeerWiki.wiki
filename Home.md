@@ -17,6 +17,7 @@
 * ["Coldbrew" APA](https://github.com/Kondziela/BeerWiki/wiki/%22Coldbrew%22-APA)
 * [Chakalaka (Africa Weizen)](https://github.com/Kondziela/BeerWiki/wiki/Chakalaka)
 * [Milkshake IPA Mango](https://github.com/Kondziela/BeerWiki/wiki/Milkshake-IPA-Mango)
+* [Pszenne Mango](https://github.com/Kondziela/BeerWiki/wiki/Mango-Pszenny)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
