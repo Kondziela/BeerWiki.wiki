@@ -16,6 +16,7 @@
 * [White IPA miliona Chmielii](https://github.com/Kondziela/BeerWiki/wiki/White-IPA-miliona-Chmielii)
 * ["Coldbrew" APA](https://github.com/Kondziela/BeerWiki/wiki/%22Coldbrew%22-APA)
 * [Chakalaka (Africa Weizen)](https://github.com/Kondziela/BeerWiki/wiki/Chakalaka)
+* [Milkshake IPA Mango](https://github.com/Kondziela/BeerWiki/wiki/Milkshake-IPA-Mango)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
