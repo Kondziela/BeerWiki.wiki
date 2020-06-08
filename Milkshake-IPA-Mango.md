@@ -1,0 +1,16 @@
+# Woda
+* zacieranie 15 L
+* wysładzanie 19 L
+# Słody
+* Pale Ale: 5 kg
+* Carahell 20-30 EBC: 0,5 kg
+# Zacieranie
+* 64*C 60 min
+* 72*C 15 min
+# Chmiele
+* Equinox:
+  * 15g | 60 min
+  * 30g | 0 min
+* Mosaic: 30 g | 0 min
+# Drożdże
+* Kveik M12
