@@ -15,7 +15,7 @@
 * [Bliźniacze Grodzisze](https://github.com/Kondziela/BeerWiki/wiki/Bli%C5%BAniacze-Grodzisze)
 * [White IPA miliona Chmielii](https://github.com/Kondziela/BeerWiki/wiki/White-IPA-miliona-Chmielii)
 * ["Coldbrew" APA](https://github.com/Kondziela/BeerWiki/wiki/%22Coldbrew%22-APA)
-* [Chakalaka (Africa Weizen)](https://github.com/Kondziela/BeerWiki/wiki/Chakalaka)
+* [Chakalaka (RPA Weizen)](https://github.com/Kondziela/BeerWiki/wiki/Chakalaka)
 * [Milkshake IPA Mango](https://github.com/Kondziela/BeerWiki/wiki/Milkshake-IPA-Mango)
 * [Pszenne Mango](https://github.com/Kondziela/BeerWiki/wiki/Mango-Pszenny)
 # Nalewki
