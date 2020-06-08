@@ -16,7 +16,7 @@
 # Ekstrakt
 * Początkowy: 12 Blg
 * Końcowy: ?
-# Drożdze
+# Drożdże
 ### WB-06 ~17*C
 # Uwagi
-* dalej niska wydajność! może pora pomyśleć o zmienie proporcji woda/słód przy zacieraniu lub wydłużyć proces
+* dalej niska wydajność! może pora pomyśleć o zmianie proporcji woda/słód przy zacieraniu lub wydłużyć proces, a na pewno warto częściej mieszać zacier a nie lenić dupsko bo się temp. trzyma
