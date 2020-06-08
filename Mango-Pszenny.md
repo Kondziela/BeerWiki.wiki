@@ -11,6 +11,6 @@
   * 20 g | 60 min
   * 30 g | 0 min
 # Drożdże
-?
+* Mauribrew Weiss
 # Ekstrakt
 * 14 Blg rozrzedzone do 10 Blg
