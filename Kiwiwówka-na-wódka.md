@@ -19,3 +19,5 @@
 * Słodycz: 8
 * Kwaśność: 7
 * alkohol: 6
+
+## Ocena końcowa: 27,5 / 40
