@@ -14,3 +14,5 @@
 * Mosaic: 30 g | 0 min
 # Drożdże
 * Kveik M12
+# Ekstrakt
+* 12 Blg
