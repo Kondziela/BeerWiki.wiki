@@ -11,11 +11,14 @@
 # Chmiele
 * Marynka
   - 40g - 60'
-* HB
+* Hallertau Blanc
   - 40g - 0'
-* SA
+  - 60g na zimno
+* Sorachi Ace
   - 40g - 0'
-* EQ
+  - 60 g na zimno
+* Ekuanot
   - 40g - 0'
+  - 100g na zimno
 # Drożdze
 * US-05 - jedno opakowanie
