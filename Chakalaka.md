@@ -15,7 +15,7 @@
 * RPA blend 2017 100g | dryhop
 # Ekstrakt
 * Początkowy: 12 Blg
-* Końcowy: ?
+* Końcowy: 2 Blg
 # Drożdże
 ### WB-06 ~17*C
 # Uwagi
