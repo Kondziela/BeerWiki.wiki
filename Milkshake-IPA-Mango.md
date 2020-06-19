@@ -15,4 +15,5 @@
 # Drożdże
 * Kveik M12
 # Ekstrakt
-* 12 Blg
+* OG: 12 Blg
+* FG: 3 Blg -> Mango (3kg 10g/100 cukr)
