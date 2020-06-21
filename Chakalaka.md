@@ -12,7 +12,8 @@
 # Chmiele
 * RPA blend 2017 15g | 60'
 * RPA blend 2017 35g | Hopstand 76*C
-* RPA blend 2017 100g | dryhop
+* RPA blend 2017 50g | dryhop
+* Citra 50g | dryhop
 # Ekstrakt
 * Początkowy: 12 Blg
 * Końcowy: 2 Blg
