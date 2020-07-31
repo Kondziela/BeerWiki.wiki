@@ -13,4 +13,5 @@
 # Drożdże
 * Mauribrew Weiss
 # Ekstrakt
-* 14 Blg rozrzedzone do 10 Blg
+* 14 Blg rozrzedzone do 10 Blg + 3 kg Mango
+* 3 Blg końcowy
