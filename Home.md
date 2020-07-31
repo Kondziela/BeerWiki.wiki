@@ -18,6 +18,7 @@
 * [Chakalaka (RPA Weizen)](https://github.com/Kondziela/BeerWiki/wiki/Chakalaka)
 * [Milkshake IPA Mango](https://github.com/Kondziela/BeerWiki/wiki/Milkshake-IPA-Mango)
 * [Pszenne Mango](https://github.com/Kondziela/BeerWiki/wiki/Mango-Pszenny)
+* [Mango Kwach](https://github.com/Kondziela/BeerWiki/wiki/Mango-Kwach)
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
