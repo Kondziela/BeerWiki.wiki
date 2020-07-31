@@ -12,6 +12,10 @@
   * 15g | 60 min
   * 30g | 0 min
 * Mosaic: 30 g | 0 min
+* Na zimno:
+  * Mosaic: 80g
+  * Ekuanot: 100g
+  * Denali: 50g
 # Drożdże
 * Kveik M12
 # Ekstrakt
