@@ -20,4 +20,4 @@
 * Kveik M12
 # Ekstrakt
 * OG: 12 Blg
-* FG: 3 Blg -> Mango (3kg 10g/100 cukr)
+* FG: 3 Blg -> Mango (3kg 10g/100 cukr) + 0,5kg laktoza
