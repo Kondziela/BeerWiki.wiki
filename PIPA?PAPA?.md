@@ -2,8 +2,8 @@
 * zacieranie: 20l
 * wysładzanie: 12l
 # Słody
-* Pilzneński 2kg
-* Pszeniczny 3kg
+* Pilzneński 3kg
+* Pszeniczny 2kg
 * Płatki pszeniczne 0,5kg
 # Zacieranie
 * 65*C - 45'
