@@ -12,12 +12,12 @@
 # Chmiele
 * Centennial 10g| 60 min.
 * Centennial 40g| 76*C
-* Centennial 10g| DryHop
+* Centennial 150g| DryHop
 
 # Ekstrakt
 * Początkowy: 13
 * Końcowy: ~3
 # Drożdze
-### US05 17*C
+### M12 Kveik Voss pokojowa ~24C
 # Uwagi
-Wysładzane po czasie ze względu na pęknięty kranik 
+Wysładzane po czasie ze względu na pęknięty kranik, coś słabo dojedzone - może tym kveikom zimno było? 
