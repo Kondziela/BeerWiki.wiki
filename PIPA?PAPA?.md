@@ -2,7 +2,7 @@
 * zacieranie: 20l
 * wysładzanie: 12l
 # Słody
-* Pilzneński 3kg
+* Pilzneński 2kg
 * Pszeniczny 3kg
 * Płatki pszeniczne 0,5kg
 # Zacieranie
@@ -11,11 +11,12 @@
 # Chmiele
 * Marynka 33g| 60 min.
 * Lubelski 50g | 0 min.
-
+* Lubelski 100g | DryHop
+* Oktawia 100g | DryHop
 # Ekstrakt
 * Początkowy: 12,5
 * Końcowy: ~3
 # Drożdze
-### M12 Kveik Voss - pokojowa ~24*C
+### US-05 17*C
 # Uwagi
-Może coś zimno tym kwejkom, że słabo jedzą? Przyszłe lato wypada potestować
+Bardzo przyjemny aromacik, trochę mało goryczy
