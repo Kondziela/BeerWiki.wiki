@@ -20,6 +20,9 @@
 * [Pszenne Mango](https://github.com/Kondziela/BeerWiki/wiki/Mango-Pszenny)
 * [Mango Kwach](https://github.com/Kondziela/BeerWiki/wiki/Mango-Kwach)
 * [Brown Porter](https://github.com/Kondziela/BeerWiki/wiki/Brown-Porter)
+* [Kveik IPA (SH Cenntenial)](https://github.com/Kondziela/BeerWiki/wiki/SH-Centennial-Kveik-IPA)
+* [PIPA?PAPA?](https://github.com/Kondziela/BeerWiki/wiki/PIPA%3FPAPA%3F)
+* 
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
