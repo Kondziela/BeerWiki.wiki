@@ -24,6 +24,7 @@
 * [Kveik IPA (SH Cenntenial)](https://github.com/Kondziela/BeerWiki/wiki/SH-Centennial-Kveik-IPA)
 * [PIPA?PAPA?](https://github.com/Kondziela/BeerWiki/wiki/PIPA%3FPAPA%3F)
 * [Powrót Króla - RIS](https://github.com/Kondziela/BeerWiki/wiki/Powr%C3%B3t-Kr%C3%B3la---RIS-II)
+* [Stout z Odzysku](https://github.com/Kondziela/BeerWiki/wiki/Stout-z-odzysku)
 
 # Nalewki
 ### Kiwiwówka
