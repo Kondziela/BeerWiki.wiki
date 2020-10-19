@@ -23,7 +23,8 @@
 * [Brown Porter](https://github.com/Kondziela/BeerWiki/wiki/Brown-Porter)
 * [Kveik IPA (SH Cenntenial)](https://github.com/Kondziela/BeerWiki/wiki/SH-Centennial-Kveik-IPA)
 * [PIPA?PAPA?](https://github.com/Kondziela/BeerWiki/wiki/PIPA%3FPAPA%3F)
-* 
+* [Powrót Króla - RIS](https://github.com/Kondziela/BeerWiki/wiki/Powr%C3%B3t-Kr%C3%B3la---RIS-II)
+
 # Nalewki
 ### Kiwiwówka
 * [Kiwiwówka na wódce](https://github.com/Kondziela/BeerWiki/wiki/Kiwiw%C3%B3wka-na-w%C3%B3dka)
