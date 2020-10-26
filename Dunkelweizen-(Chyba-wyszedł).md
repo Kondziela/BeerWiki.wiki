@@ -15,7 +15,7 @@
 * Hellertau Traditionel 30 g | 60 min.
 # Ekstrakt
 * Początkowy: 14->13,5 blg 
-* Końcowy: ?
+* Końcowy: 3 Blg
 # Drożdze
 ### WB06
 # Uwagi
