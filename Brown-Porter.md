@@ -6,6 +6,7 @@
 * Brown: 0,5kg
 * Pale Ale: 5kg
 * Płatki owsiane : 0,5kg
+* Czekoladowy pszeniczny: 0,17kg
 # Zacieranie
 * 69*C - 90 min
 * 72*C - 10 min
