@@ -25,6 +25,7 @@
 * [PIPA?PAPA?](https://github.com/Kondziela/BeerWiki/wiki/PIPA%3FPAPA%3F)
 * [Powrót Króla - RIS](https://github.com/Kondziela/BeerWiki/wiki/Powr%C3%B3t-Kr%C3%B3la---RIS-II)
 * [Stout z Odzysku](https://github.com/Kondziela/BeerWiki/wiki/Stout-z-odzysku)
+* [Kękę Samson](https://github.com/Kondziela/BeerWiki/wiki/K%C4%99k%C4%99-Samson-(Saison))
 
 # Nalewki
 ### Kiwiwówka
