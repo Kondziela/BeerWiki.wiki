@@ -28,6 +28,7 @@
 * [Kękę Samson](https://github.com/Kondziela/BeerWiki/wiki/K%C4%99k%C4%99-Samson-(Saison))
 * [Roggenbier](https://github.com/Kondziela/BeerWiki/wiki/Roggenbier)
 * [Sweetstout/Cherry](https://github.com/Kondziela/BeerWiki/wiki/Sweetsout-Cherry-Stout)
+* [HopTrail: Galaxy](https://github.com/Kondziela/BeerWiki/wiki/HopTrail:-Galaxy)
 
 # Nalewki
 ### Kiwiwówka
