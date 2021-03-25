@@ -10,8 +10,8 @@
 * 66*C    60'
 * 72*C    10'
 ## Chmiele
-* Hellertau Tradition > 20g 60'
-                      > 30g 5'
+* Hellertau Tradition >20g 60'
+                      >30g 5'
 
 
 ## Drożdże
