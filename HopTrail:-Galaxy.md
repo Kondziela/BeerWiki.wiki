@@ -21,7 +21,7 @@
 * New England Ale Lalbrew 1op 19*C
 
 ## Ekstrakt
-* początkowy:   12,9 Blg (~19l)
+* początkowy:   12,9 Brix(~19l)
 * końcowy:      ? Blg
 
 ## Refermentacja
