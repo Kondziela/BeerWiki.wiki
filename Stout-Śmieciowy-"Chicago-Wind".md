@@ -21,7 +21,7 @@
 
 
 ## Drożdże
-* ?
+* US-05 1 saszetka
 
 ## Ekstrakt
 * początkowy:   14,1 Blg (~20l)
