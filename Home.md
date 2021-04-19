@@ -29,6 +29,7 @@
 * [Roggenbier](https://github.com/Kondziela/BeerWiki/wiki/Roggenbier)
 * [Sweetstout/Cherry](https://github.com/Kondziela/BeerWiki/wiki/Sweetsout-Cherry-Stout)
 * [HopTrail: Galactus (Galaxy)](https://github.com/Kondziela/BeerWiki/wiki/HopTrail:-Galaxy)
+* [Witbier: Księżniczki na ziarnku grochu](https://github.com/Kondziela/BeerWiki/wiki/Witbier-Ksi%C4%99%C5%BCniczki-na-ziarnku-grochu)
 
 # Nalewki
 ### Kiwiwówka
