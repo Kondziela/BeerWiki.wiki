@@ -18,7 +18,7 @@
 
 
 ## Drożdże
-* ?
+* Lalbrew verdant IPA - 1 saszetka
 
 ## Ekstrakt
 * początkowy:   15,3 Blg (~21l)
