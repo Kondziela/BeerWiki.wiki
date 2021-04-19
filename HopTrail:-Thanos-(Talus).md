@@ -18,7 +18,7 @@
 
 
 ## Drożdże
-* New England Ale Lalbrew 1op 19*C
+* ?
 
 ## Ekstrakt
 * początkowy:   15,3 Blg (~21l)
