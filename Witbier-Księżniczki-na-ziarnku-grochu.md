@@ -18,7 +18,7 @@
 * H.Tradition:    20g | F/O
 
 ## Drożdże
-* ?
+* MJ's M21 - 1 saszetka
 
 ## Ekstrakt
 * początkowy:   11,6 Blg (21L)
